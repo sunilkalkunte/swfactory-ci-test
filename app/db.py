@@ -18,3 +18,10 @@ def init_db():
             "status TEXT NOT NULL DEFAULT 'open')"
         )
     connection.close()
+
+
+def count_tasks():
+    connection = connect()
+    count = connection.execute("SELECT COUNT(*) FROM tasks").fetchone()[0]
+    connection.close()
+    return count
