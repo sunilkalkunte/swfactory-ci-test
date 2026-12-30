@@ -1,0 +1,13 @@
+{
+  "extraKnownMarketplaces": {
+    "swfactory": {
+      "source": {
+        "source": "github",
+        "repo": "sunilkalkunte/swfactory"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "swfactory@swfactory": true
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "commands": {
+    "test": "python -m pytest -q",
+    "lint": "ruff check .",
+    "typecheck": "mypy app"
+  },
+  "models": {
+    "strong": "opus",
+    "standard": "sonnet"
+  },
+  "limits": {
+    "max_changed_lines": 400
+  },
+  "pr": true
+}
